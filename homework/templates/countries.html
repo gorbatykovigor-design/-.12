@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h1 class="mb-4">Країни для подорожей ✈️</h1>
+
+<ul class="list-group">
+    {% for country in countries %}
+        <li class="list-group-item">
+            {{ country }}
+        </li>
+    {% endfor %}
+</ul>
+
+{% endblock %}
